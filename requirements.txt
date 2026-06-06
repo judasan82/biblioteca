@@ -1,0 +1,6 @@
+Flask>=2.2
+Flask-SQLAlchemy>=3.0
+Flask-Migrate>=4.0
+python-dotenv>=1.0
+# MySQL driver (PyMySQL) -- puede usar `mysqlclient` si lo prefiere
+PyMySQL>=1.0
